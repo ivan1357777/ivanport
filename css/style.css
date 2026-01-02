@@ -9744,10 +9744,20 @@ h6,
 }
 
 .section-back-title {
-  background-image: linear-gradient(135deg, #4a4a4a 0%, #2f2f2f 50%, #1f1f1f 100%);
+  background-image: linear-gradient(135deg, #0BCEAF 0%, #0BCEAF 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
+  color: #0BCEAF;
+}
+
+.section-front-title {
   color: #2f2f2f;
+}
+
+.hero-name {
+  -webkit-text-stroke: 0;
+  color: #0BCEAF;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
 }
 
 .btn {
@@ -9822,6 +9832,11 @@ h6,
 .typed-cursor {
   font-size: 45px;
   color: #ffffff;
+  display: none;
+}
+.typed-text-output {
+  margin: 0;
+  display: inline-block;
 }
 
 .btn-play {
