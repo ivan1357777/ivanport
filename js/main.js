@@ -105,7 +105,14 @@
 
 
     // Testimonials carousel
-    $(".testimonial-carousel").owlCarousel({
+    var $testimonialCarousel = $(".testimonial-carousel");
+    $testimonialCarousel.each(function () {
+        var $this = $(this);
+        var items = $this.children().toArray();
+        items.sort(function () { return Math.random() - 0.5; });
+        $this.empty().append(items);
+    });
+    $testimonialCarousel.owlCarousel({
         autoplay: true,
         smartSpeed: 1500,
         dots: true,
